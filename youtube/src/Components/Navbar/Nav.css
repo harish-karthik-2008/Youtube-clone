@@ -1,0 +1,98 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.hor-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100px;
+  background: white;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid #ddd;
+  z-index: 100;
+}
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search {
+  width: 500px;
+  height: 38px;
+  border-radius: 20px;
+  padding: 0 15px;
+  border: 1px solid #ccc;
+  margin-left: 300px;
+}
+
+.sidebar {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  width: 220px;
+  height: 800px;
+  gap: 22px;
+  background: white;
+  padding: 15px 15px;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+.section-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.menu-section {
+  margin-bottom: 100px;
+}
+
+.nav-item,
+.sub {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 5px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-item:hover,
+.sub:hover {
+  background: #f2f2f2;
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+}
+
+.sub-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.content-area {
+  margin-left: 250px;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+.login{
+    margin-left: auto;
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: lightcoral;
+    color: white;
+}

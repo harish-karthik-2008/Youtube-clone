@@ -1,0 +1,24 @@
+
+.home-layout {
+  display: flex;
+}
+
+.content-area {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  row-gap: 70px;   
+  column-gap: 50px;      
+}
+
+.video {
+  width: 380px;
+  height: 220px;  /* adjust height if needed */
+  border: none;
+  border-radius: 10px;
+}
+
+.title{
+    display: flex;
+  align-items: center;  /* centers vertically */
+  gap: 10px;
+}
