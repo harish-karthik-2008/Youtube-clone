@@ -46,7 +46,7 @@ const Home = () => {
           src='https://www.youtube.com/embed/F0_aypvtW8Y'
           className='video'
           allowFullScreen /><br></br>
-          <div className='title'><img src={logo9} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
+          <div className='title'><img src={logo8} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
             <h3>The Best Yorkers of the 2019 CWC! | Unplayable Deliveries | ICC Cricket World Cup 2019</h3></div>
           <b style={{ margin: "40px" }}>ICC</b><br></br><span style={{ margin: "40px" }}>12M subscribers</span></label>
 
@@ -54,7 +54,7 @@ const Home = () => {
           src='https://www.youtube.com/embed/q4ymqBnJUQI'
           className="video"
           allowFullScreen /><br></br>
-          <div className='title'><img src={logo8} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
+          <div className='title'><img src={logo9} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
             <h3>Vaibha Suryavanshi's 50 Moment | India 'A' vs UAE | DP World Asia Cup Rising Stars 2025</h3></div>
           <b style={{ margin: "40px" }}>Asian Cricket Council</b><br></br><span style={{ margin: "40px" }}>5M subscribers</span></label>
 
@@ -70,7 +70,7 @@ const Home = () => {
           src='https://www.youtube.com/embed/KgpnfT5bgLY?list=RDKgpnfT5bgLY'
           className="video"
           allowFullScreen /><br></br>
-          <div className='title'><img src={logo1} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
+          <div className='title'><img src={logo1} style={{ width: "40px", height: "35px", borderRadius: "20%" }}></img>
             <h3>Jana Nayagan – Thalapathy Kacheri Lyric Video| Thalapathy Vijay| H Vinoth| Anirudh| Pooja Hegde| KVN</h3></div>
           <b style={{ margin: "40px" }}>T-Series</b><br></br><span style={{ margin: "40px" }}>307M subscribers</span></label>
 
@@ -86,7 +86,7 @@ const Home = () => {
           src='https://www.youtube.com/embed/pwjtJnLlVjs'
           className="video"
           allowFullScreen /><br></br>
-          <div className='title'><img src={logo1} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
+          <div className='title'><img src={logo1} style={{ width: "40px", height: "35px", borderRadius: "20%" }}></img>
             <h3>VARANASI to the WORLD - Mahesh Babu | Priyanka Chopra | Prithviraj | SS Rajamouli |MM Keeravaani</h3></div>
           <b style={{ margin: "40px" }}>T-Series</b><br></br><span style={{ margin: "40px" }}>307M subscribers</span></label>
 
@@ -102,7 +102,7 @@ const Home = () => {
           src='https://www.youtube.com/embed/jxCRlebiebw'
           className="video"
           allowFullScreen /><br></br>
-          <div className='title'><img src={logo1} style={{ width: "40px", height: "35px", borderRadius: "50%" }}></img>
+          <div className='title'><img src={logo1} style={{ width: "40px", height: "35px", borderRadius: "20%" }}></img>
             <h3>The GOAT (Official Trailer) Tamil: Thalapathy Vijay | Venkat Prabhu | Yuvan Shankar Raja | T-Series</h3></div>
           <b style={{ margin: "40px" }}>T-Series</b><br></br><span style={{ margin: "40px" }}>307M subscribers</span></label>
 

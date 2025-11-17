@@ -1,10 +1,10 @@
 
 import React from 'react'
 import {useNavigate} from "react-router-dom";
-import logo from"./logo.jpg";
-import csk from"./csk.jpg";
-import ronaldo from"./ronaldo.jpg";
-import mrbeast from"./mrbeast.png";
+import logo from"../../assets/YouTube-Logo.png";
+import csk from"../../assets/csk.jpg";
+import ronaldo from"../../assets/ronaldo.jpg";
+import mrbeast from"../../assets/mrbeast.png";
 import { FaHome } from "react-icons/fa";
 import { MdSportsCricket } from "react-icons/md";
 import { SiYoutubegaming } from "react-icons/si";
@@ -21,10 +21,9 @@ const Nav = () => {
     <div>
         <div className='hor-nav'>
         <div className="logo-box">
-        <img src={logo} style={{width:"80px"}} />
+        <img src={logo} style={{width:"150px",borderRadius:"30%"}} />
 
         </div>
-        <h1 className='title'>YouTube</h1>
         <input type="text" placeholder="Search" className='search'/>
         <CiSearch style={{width:"30px",height:"30px", marginLeft:"-40px"}} />
         <button className='login' onClick={()=>navigate("/Login")}>Login</button>

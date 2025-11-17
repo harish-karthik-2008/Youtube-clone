@@ -37,7 +37,7 @@ const Sports = () => {
           src='https://www.youtube.com/embed/F0_aypvtW8Y'
           className='video'
           allowFullScreen/><br></br>
-          <div className='title'><img src={logo9} style={{width:"40px", height:"35px",borderRadius:"50%"}}></img>
+          <div className='title'><img src={logo8} style={{width:"40px", height:"35px",borderRadius:"50%"}}></img>
           <h3>The Best Yorkers of the 2019 CWC! | Unplayable Deliveries | ICC Cricket World Cup 2019</h3></div>
           <b style={{margin:"40px"}}>ICC</b><br></br><span style={{margin:"40px"}}>12M subscribers</span></label>
       
@@ -45,7 +45,7 @@ const Sports = () => {
             src='https://www.youtube.com/embed/q4ymqBnJUQI'
             className="video"
             allowFullScreen/><br></br>
-            <div className='title'><img src={logo8} style={{width:"40px", height:"35px",borderRadius:"50%"}}></img>
+            <div className='title'><img src={logo9} style={{width:"40px", height:"35px",borderRadius:"50%"}}></img>
             <h3>Vaibha Suryavanshi's 50 Moment | India 'A' vs UAE | DP World Asia Cup Rising Stars 2025</h3></div>
             <b style={{margin:"40px"}}>Asian Cricket Council</b><br></br><span style={{margin:"40px"}}>5M subscribers</span></label>
       

@@ -4,7 +4,7 @@ import logo5 from "../../assets/Thinkmusic.jpg"
 import logo2 from "../../assets/SunTv.jpg"
 import Nav from '../../Components/Navbar/Nav.jsx'
 
-const Music = () => {
+ const Music = () => {
   return (
     <div className='.home-layout'>
       <Nav />
